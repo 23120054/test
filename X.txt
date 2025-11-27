@@ -1,0 +1,4 @@
+def main():
+	print("X")
+
+if_name_=="_name
